@@ -12,8 +12,13 @@
   "overrides": {
     "ws": "^8.21.0",
     "uuid": "^11.1.1",
-    "axios": "^1.17.0",
-    "valibot": "^1.4.1",
+    "axios": "^1.18.1",
+    "valibot": "^1.4.2",
+    "form-data": "^4.0.6",
+    "js-yaml": "^4.3.0",
+    "postcss": "^8.5.19",
+    "esbuild": "^0.28.1",
+    "sharp": "^0.35.3",
     "@metamask/sdk": "^0.33.1",
     "@metamask/sdk-communication-layer": "^0.33.1"
   },
@@ -21,7 +26,7 @@
     "@dynamic-labs/ethereum": "4.52.2",
     "@dynamic-labs/ethers-v6": "4.52.2",
     "@dynamic-labs/sdk-react-core": "4.52.2",
-    "@halliday-sdk/payments": "^3.2.0",
+    "@halliday-sdk/payments": "^4.0.0",
     "ethers": "^6.16.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
